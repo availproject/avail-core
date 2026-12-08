@@ -13,14 +13,14 @@ bounded-collections = { version = "0.3", default-features = false }
 scale-info = { version = "2", default-features = false, features = ["derive"] }
 
 # Polkadot SDK
-binary-merkle-tree = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-std = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-trie = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-runtime = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-frame-support = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-runtime-interface = { git = "https://github.com/availproject/polkadot-sdk", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-storage = { git = "https://github.com/availproject/polkadot-sdk.git", tag = "polkadot-1.24.0-patch-1", default-features = false }
-sp-debug-derive = { git = "https://github.com/availproject/polkadot-sdk.git", tag = "polkadot-1.24.0-patch-1", default-features = false }
+binary-merkle-tree = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-std = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-trie = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-runtime = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+frame-support = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-runtime-interface = { git = "https://github.com/availproject/polkadot-sdk", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-storage = { git = "https://github.com/availproject/polkadot-sdk.git", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
+sp-debug-derive = { git = "https://github.com/availproject/polkadot-sdk.git", rev = "89f31d8fcc7a1a482c1b3cfbbda5fe22964324ed", default-features = false }
 
 primitive-types = { version = "0.13.1",  default-features = false, features = ["codec", "scale-info"] }
 
