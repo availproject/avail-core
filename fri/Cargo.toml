@@ -57,3 +57,8 @@ runtime = [ "avail-core/runtime" ]
 name = "fri_benches"
 harness = false
 required-features = ["bench"]
+
+[[bench]]
+name = "security_matrix"
+harness = false
+required-features = ["bench"]
